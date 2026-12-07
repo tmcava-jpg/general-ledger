@@ -1,0 +1,15 @@
+code,name,type,parent
+1000,Cash,Asset,
+1100,Accounts Receivable,Asset,
+1200,Inventory,Asset,
+1500,Equipment,Asset,
+2000,Accounts Payable,Liability,
+2100,Loan Payable,Liability,
+3000,Owner's Equity,Equity,
+4000,Sales Revenue,Revenue,
+4001,Rose Revenue,Revenue,4000
+5000,Cost of Goods Sold,Expense,
+5001,Wrapping,Expense,5000
+6100,Rent Expense,Expense,
+6200,Wages Expense,Expense,
+6300,Other Business Expenses,Expense,

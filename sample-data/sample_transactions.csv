@@ -1,0 +1,61 @@
+entry,date,reference,description,contact,account,memo,debit,credit
+1,2026-01-02,OPEN-001,Owner investment to start the business,,1000,,25000.00,
+1,2026-01-02,OPEN-001,Owner investment to start the business,,3000,,,25000.00
+2,2026-01-03,LOAN-001,Bank loan proceeds,,1000,,15000.00,
+2,2026-01-03,LOAN-001,Bank loan proceeds,,2100,,,15000.00
+3,2026-01-05,EQ-1001,Delivery van and flower coolers,,1500,Van,14500.00,
+3,2026-01-05,EQ-1001,Delivery van and flower coolers,,1500,Walk-in cooler,3500.00,
+3,2026-01-05,EQ-1001,Delivery van and flower coolers,,1000,,,18000.00
+4,2026-01-06,BILL-101,Opening inventory purchase on account,Jorge Posada,1200,,4200.00,
+4,2026-01-06,BILL-101,Opening inventory purchase on account,Jorge Posada,2000,,,4200.00
+5,2026-01-31,RENT-01,January shop rent,,6100,,2500.00,
+5,2026-01-31,RENT-01,January shop rent,,1000,,,2500.00
+6,2026-01-31,PAY-01,January wages,,6200,,3800.00,
+6,2026-01-31,PAY-01,January wages,,1000,,,3800.00
+7,2026-02-03,INV-2001,Wedding flowers invoiced,Ben Rice,1100,,3250.00,
+7,2026-02-03,INV-2001,Wedding flowers invoiced,Ben Rice,4001,Roses and centerpieces,,2800.00
+7,2026-02-03,INV-2001,Wedding flowers invoiced,Ben Rice,4000,Delivery and setup,,450.00
+8,2026-02-03,COGS-0203,Cost of wedding flowers,,5000,Flowers used,1150.00,
+8,2026-02-03,COGS-0203,Cost of wedding flowers,,5001,Wrapping and ribbon,125.00,
+8,2026-02-03,COGS-0203,Cost of wedding flowers,,1200,,,1275.00
+9,2026-02-14,SALE-0214,Valentine's Day cash sales,,1000,,6480.00,
+9,2026-02-14,SALE-0214,Valentine's Day cash sales,,4001,Rose bouquets,,5600.00
+9,2026-02-14,SALE-0214,Valentine's Day cash sales,,4000,Cards and vases,,880.00
+10,2026-02-14,COGS-0214,Cost of Valentine's Day sales,,5000,,2150.00,
+10,2026-02-14,COGS-0214,Cost of Valentine's Day sales,,5001,,310.00,
+10,2026-02-14,COGS-0214,Cost of Valentine's Day sales,,1200,,,2460.00
+11,2026-02-20,PMT-101,Payment on BILL-101,Jorge Posada,2000,,4200.00,
+11,2026-02-20,PMT-101,Payment on BILL-101,Jorge Posada,1000,Check 1001,,4200.00
+12,2026-02-28,RENT-02,February shop rent,,6100,,2500.00,
+12,2026-02-28,RENT-02,February shop rent,,1000,,,2500.00
+13,2026-02-28,PAY-02,February wages,,6200,,3650.00,
+13,2026-02-28,PAY-02,February wages,,1000,,,3650.00
+14,2026-03-02,DEP-2001,Payment received for INV-2001,Ben Rice,1000,,3250.00,
+14,2026-03-02,DEP-2001,Payment received for INV-2001,Ben Rice,1100,,,3250.00
+15,2026-03-05,BILL-102,Packaging and ribbon supplies,Aaron Donald,5001,,640.00,
+15,2026-03-05,BILL-102,Packaging and ribbon supplies,Aaron Donald,2000,,,640.00
+16,2026-03-10,BILL-103,Inventory purchase on account,Puca Nacua,1200,,3900.00,
+16,2026-03-10,BILL-103,Inventory purchase on account,Puca Nacua,2000,,,3900.00
+17,2026-03-15,INV-2002,Corporate event arrangements,Derek Jeter,1100,,2100.00,
+17,2026-03-15,INV-2002,Corporate event arrangements,Derek Jeter,4000,,,2100.00
+18,2026-03-15,COGS-0315,Cost of corporate event flowers,,5000,,780.00,
+18,2026-03-15,COGS-0315,Cost of corporate event flowers,,1200,,,780.00
+19,2026-03-20,MISC-03,March utilities insurance and card fees,,6300,Utilities,285.00,
+19,2026-03-20,MISC-03,March utilities insurance and card fees,,6300,Insurance,180.00,
+19,2026-03-20,MISC-03,March utilities insurance and card fees,,6300,Card processing fees,95.00,
+19,2026-03-20,MISC-03,March utilities insurance and card fees,,1000,,,560.00
+20,2026-03-31,LOAN-PMT-01,Loan payment (principal and interest),,2100,Principal,600.00,
+20,2026-03-31,LOAN-PMT-01,Loan payment (principal and interest),,6300,Interest,112.50,
+20,2026-03-31,LOAN-PMT-01,Loan payment (principal and interest),,1000,,,712.50
+21,2026-03-31,RENT-03,March shop rent,,6100,,2500.00,
+21,2026-03-31,RENT-03,March shop rent,,1000,,,2500.00
+22,2026-03-31,PAY-03,March wages,,6200,,3900.00,
+22,2026-03-31,PAY-03,March wages,,1000,,,3900.00
+23,2026-04-04,INV-2003,Arrangements sold to Mariano Rivera,Mariano Rivera,1100,,1475.00,
+23,2026-04-04,INV-2003,Arrangements sold to Mariano Rivera,Mariano Rivera,4001,,,1475.00
+24,2026-04-06,BILL-104,Specialty stems bought from Mariano Rivera,Mariano Rivera,1200,,820.00,
+24,2026-04-06,BILL-104,Specialty stems bought from Mariano Rivera,Mariano Rivera,2000,,,820.00
+25,2026-04-12,DRAW-001,Owner draw,,3000,,1500.00,
+25,2026-04-12,DRAW-001,Owner draw,,1000,,,1500.00
+26,2026-04-15,DEP-2002,Partial payment received for INV-2002,Derek Jeter,1000,,1000.00,
+26,2026-04-15,DEP-2002,Partial payment received for INV-2002,Derek Jeter,1100,,,1000.00

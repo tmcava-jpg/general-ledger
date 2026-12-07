@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>General Ledger</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="brand">General Ledger</div>
+    <a href="#/dashboard">Dashboard</a>
+    <div class="nav-group">Record</div>
+    <a href="#/entries/new">+ New Journal Entry</a>
+    <a href="#/entries">Journal Entries</a>
+    <a href="#/recurring">Recurring Entries</a>
+    <div class="nav-group">Setup</div>
+    <a href="#/accounts">Chart of Accounts</a>
+    <a href="#/contacts">Customers &amp; Vendors</a>
+    <a href="#/import">Import</a>
+    <div class="nav-group">Review</div>
+    <a href="#/ledger">Transaction Ledger</a>
+    <a href="#/trial-balance">Trial Balance</a>
+    <a href="#/balance-sheet">Balance Sheet</a>
+    <a href="#/pnl">Profit &amp; Loss</a>
+    <a href="#/audit">Audit Log</a>
+    <div id="userBox" class="user-box"></div>
+  </nav>
+  <main id="app"></main>
+  <div id="printStamp" class="print-only"></div>
+  <div id="toast" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>

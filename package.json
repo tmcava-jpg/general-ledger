@@ -1,0 +1,21 @@
+{
+  "name": "general-ledger",
+  "version": "1.0.0",
+  "description": "A small, accurate double-entry general ledger for small businesses",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "demo": "node scripts/demo.js",
+    "test": "node --test"
+  },
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  }
+}
